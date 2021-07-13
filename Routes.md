@@ -49,7 +49,7 @@ _Description:_ Adds a new user in the MongoDB. Adds a Welcome notification on th
 _Output Body:_ Returns 200 on success, otherwise returns error
 ***
 _Route:_ /user/getUser\
-_Input Body:_ { "uid": uid,}\
+_Query Params:_ { "uid": uid,}\
 _Public/Protected:_ Public\
 _Description:_ Gets the user data from MongoDB\
 _Output Body:_ {\
